@@ -1,0 +1,2 @@
+# Cognetix-Technology
+FULL STACK DEVELOPMENT- INTERNSHIP
